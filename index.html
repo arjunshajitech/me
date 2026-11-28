@@ -4,128 +4,302 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arjun Shaji | Big fish in a small pond</title>
-  <meta name="description" content="Arjun Shaji — Software Engineer. Big fish in a small pond. Research & Development Engineer specializing in Go, WebRTC, VoIP, and scalable systems.">
+  <title>Arjun Shaji | Software Engineer</title>
+  <meta name="description" content="Arjun Shaji — Software Engineer. Research & Development Engineer specializing in Go, WebRTC, VoIP, and scalable systems.">
   <meta name="keywords" content="Arjun Shaji, Software Engineer, WebRTC, Go, Golang, SIP, VoIP, Backend Developer">
   <meta name="author" content="Arjun Shaji">
   <meta name="robots" content="index, follow">
-  
+
   <meta property="og:type" content="website">
   <meta property="og:title" content="Arjun Shaji | Software Engineer">
-  <meta property="og:description" content="Arjun Shaji — Software Engineer. Big fish in a small pond. Research & Development Engineer specializing in Go, WebRTC, VoIP, and scalable systems.">
+  <meta property="og:description" content="Arjun Shaji — Software Engineer. Research & Development Engineer specializing in Go, WebRTC, VoIP, and scalable systems.">
   <meta property="og:url" content="https://arjunshaji.me/">
-  
+
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Arjun Shaji | Software Engineer">
-  <meta name="twitter:description" content="Arjun Shaji — Software Engineer. Big fish in a small pond.">
+  <meta name="twitter:description" content="Arjun Shaji — Software Engineer.">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- Dynamic background fish pond simulation -->
-  <canvas id="pond-canvas"></canvas>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></symbol>
+      <symbol id="i-redo" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-bird" viewBox="0 0 24 24"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></symbol>
+    </defs>
+  </svg>
+  <div class="app">
 
-  <main class="container">
-    <div class="details-content">
-      <h2 class="name">arjun shaji</h2>
-      <p class="role">research & development engineer / software engineer</p>
-
-      <div class="top-nav">
-        <a href="https://github.com/arjunshajitech" target="_blank" class="nav-link">github</a>
-        <a href="https://www.linkedin.com/in/arjunsulushaji/" target="_blank" class="nav-link">linkedin</a>
-        <a href="https://blog.arjunshaji.me/" target="_blank" class="nav-link">blog</a>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="spark"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span>
+        <span>arjun<b>GPT</b></span>
       </div>
 
-      <section class="section-block">
-        <p class="bio-text">I work on R&D for real-time voice and video systems, focusing on low latency, concurrency, and efficient real-time media processing.</p>
-        <ul class="bio-list">
-          <li>Open source contributor — <a href="https://github.com/pion" target="_blank">pion</a>.</li>
-          <li>Curiosity at 3 AM :)</li>
-        </ul>
-      </section>
+      <a class="new-chat" href="#top"><svg class="i" aria-hidden="true"><use href="#i-pen"/></svg>New chat</a>
 
-      <section class="section-block">
-        <h3 class="section-heading">Live Projects</h3>
+      <p class="side-label">Today</p>
+      <nav class="history">
+        <a href="#about">Who is Arjun?</a>
+        <a href="#projects">Live projects</a>
+        <a href="#skills">Skills &amp; tech stack</a>
+        <a href="#experience">Work experience</a>
+      </nav>
 
-        <div class="item-header">
-          <h4 class="company-name"><a href="https://openletter.live/" target="_blank" class="nav-link" style="color: #ffffff;">openletter.live</a></h4>
+      <p class="side-label">Elsewhere</p>
+      <nav class="history">
+        <a href="https://github.com/arjunshajitech" target="_blank" rel="noopener">github<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://www.linkedin.com/in/arjunsulushaji/" target="_blank" rel="noopener">linkedin<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://blog.arjunshaji.me/" target="_blank" rel="noopener">blog<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+      </nav>
+
+      <div class="side-user">
+        <span class="avatar avatar-user">you</span>
+        <div>
+          <strong>Free plan</strong>
+          <small>unlimited arjun, no tokens needed</small>
         </div>
-        <p class="bio-text" style="margin: 0.5rem 0 0 0;">Every special moment deserves a beautiful invitation.</p>
+      </div>
+    </aside>
 
-        <div class="item-header" style="margin-top: 1.25rem;">
-          <h4 class="company-name"><a href="https://bird.arjunshaji.me/" target="_blank" class="nav-link" style="color: #ffffff;">bird</a></h4>
-        </div>
-        <p class="bio-text" style="margin: 0.5rem 0 0 0;">A free, open-source reminder tool for Linux that flies a bird across your screen.</p>
-      </section>
+    <!-- MAIN -->
+    <main class="main" id="top">
+      <header class="topbar">
+        <button class="model" type="button" id="model">
+          arjunshajitech <span>R&amp;D</span> <svg class="i" aria-hidden="true"><use href="#i-chev"/></svg>
+        </button>
+        <span class="online"><i></i>online · 0ms latency (allegedly)</span>
+      </header>
 
-      <section class="section-block">
-        <h3 class="section-heading">Skills</h3>
-        <ul class="bio-list" style="margin-bottom: 1rem;">
-          <li>Designing and developing technical strategies</li>
-          <li>Managing multiple responsibilities and priorities</li>
-          <li>Mentoring team members</li>
-          <li>Building innovative and scalable solutions</li>
-          <li>Full Stack Development</li>
-          <li>VOIP / H.323 / SIP / WebRTC</li>
-          <li>Working with Agile and Kanban methodologies</li>
-          <li>Building E2EE solutions</li>
-        </ul>
-        <div class="tech-tags">
-          <span>Java</span><span>Go</span><span>C++</span><span>JavaScript</span><span>Node.js</span><span>Vue</span><span>Nuxt</span><span>Spring Boot</span><span>Express</span><span>Kafka</span><span>RabbitMQ</span><span>ActiveMQ</span><span>MySQL</span><span>Postgres</span><span>Redis</span><span>Clickhouse</span><span>Typesense</span><span>Milvus</span><span>Docker</span><span>Debezium</span><span>Git</span><span>Opentelemetry</span><span>ETCD</span>
-        </div>
-      </section>
+      <div class="chips">
+        <a href="#about">Who is Arjun?</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+      </div>
 
-      <section class="section-block">
-        <h3 class="section-heading">Experience</h3>
+      <div class="thread" id="thread">
 
-        <div class="experience-item">
-          <div class="item-header">
-            <h4 class="company-name">Techgentsia</h4>
-            <p class="company-meta">Full-time &bull; Cherthala, Kerala, India</p>
-          </div>
-
-          <div class="role-block">
-            <div class="role-header">
-              <span class="role-title">Research And Development Engineer</span>
-              <span class="role-duration">Oct 2024 — Present</span>
-            </div>
-            <ul class="role-details">
-              <li>Built and maintained VoIP-based communication systems using Go (Golang).</li>
-              <li>Designed systems for high performance and scalability.</li>
-              <li>Developed and optimized Selective Forwarding Unit (SFU) solutions for large-scale video
-                conferencing.</li>
-              <li>Designed and implemented protocol and media gateways for interoperability between communication
-                networks and platforms.</li>
-            </ul>
-            <div class="tech-tags">
-              <span>Go</span><span>WebRTC</span><span>SIP</span><span>H.323</span><span>VOIP</span><span>E2EE</span><span>Kafka</span><span>Redis</span><span>ETCD</span><span>Opentelemetry</span>
-            </div>
-          </div>
-
-          <div class="role-block">
-            <div class="role-header">
-              <span class="role-title">Software Engineer</span>
-              <span class="role-duration">Apr 2023 — Oct 2024</span>
-            </div>
-            <ul class="role-details">
-              <li>Developed backend applications using Spring Framework.</li>
-              <li>Built scalable services and APIs with Node.js.</li>
-              <li>Created UI in Vue.js / Nuxt.</li>
-              <li>Developed SQL-based solutions using MySQL, PostgreSQL, and Hibernate.</li>
-              <li>Worked with Agile and Kanban methodologies.</li>
-            </ul>
-            <div class="tech-tags">
-              <span>Java</span><span>Spring
-                Boot</span><span>Node.js</span><span>Vue.js</span><span>Nuxt</span><span>MySQL</span>
+        <!-- ABOUT -->
+        <section class="turn" id="about">
+          <div class="msg msg-user"><p>who is arjun shaji?</p></div>
+          <div class="msg msg-ai">
+            <span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span>
+            <div class="msg-body">
+              <p class="thought">Thought for 3 AM seconds <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></p>
+              <h1 class="name">Arjun Shaji</h1>
+              <p class="role">research &amp; development engineer / software engineer</p>
+              <p>I work on R&amp;D for real-time voice and video systems, focusing on low latency, concurrency, and efficient real-time media processing.</p>
+              <ul>
+                <li>Open source contributor — <a href="https://github.com/pion" target="_blank" rel="noopener">pion</a>.</li>
+                <li>Curiosity at 3 AM :)</li>
+              </ul>
+              <div class="link-row">
+                <a href="https://github.com/arjunshajitech" target="_blank" rel="noopener">github<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+                <a href="https://www.linkedin.com/in/arjunsulushaji/" target="_blank" rel="noopener">linkedin<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+                <a href="https://blog.arjunshaji.me/" target="_blank" rel="noopener">blog<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+              </div>
+              <div class="actions" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-redo"/></svg></span></div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-    </div>
-  </main>
+        <!-- PROJECTS -->
+        <section class="turn" id="projects">
+          <div class="msg msg-user"><p>show me something he actually shipped</p></div>
+          <div class="msg msg-ai">
+            <span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span>
+            <div class="msg-body">
+              <p>Sure! Here are his <strong>live projects</strong>, no hallucinations, I promise:</p>
+              <div class="cards">
+                <a class="card" href="https://openletter.live/" target="_blank" rel="noopener">
+                  <span class="card-icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                  <h3>openletter.live</h3>
+                  <p>Every special moment deserves a beautiful invitation.</p>
+                  <span class="card-go">open <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span>
+                </a>
+                <a class="card" href="https://bird.arjunshaji.me/" target="_blank" rel="noopener">
+                  <span class="card-icon"><svg class="i" aria-hidden="true"><use href="#i-bird"/></svg></span>
+                  <h3>bird</h3>
+                  <p>A free, open-source reminder tool for Linux that flies a bird across your screen.</p>
+                  <span class="card-go">open <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span>
+                </a>
+              </div>
+              <div class="actions" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-redo"/></svg></span></div>
+            </div>
+          </div>
+        </section>
 
-  <script src="script.js"></script>
+        <!-- SKILLS -->
+        <section class="turn" id="skills">
+          <div class="msg msg-user"><p>what can he do? be honest</p></div>
+          <div class="msg msg-ai">
+            <span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span>
+            <div class="msg-body">
+              <p>Great question! Here's a summary of his <strong>skills</strong>:</p>
+              <ol class="skills">
+                <li>Designing and developing technical strategies</li>
+                <li>Managing multiple responsibilities and priorities</li>
+                <li>Mentoring team members</li>
+                <li>Building innovative and scalable solutions</li>
+                <li>Full Stack Development</li>
+                <li>VOIP / H.323 / SIP / WebRTC</li>
+                <li>Working with Agile and Kanban methodologies</li>
+                <li>Building E2EE solutions</li>
+              </ol>
+              <div class="code">
+                <div class="code-head"><span>stack.json</span><span><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg> copy</span></div>
+                <div class="tags">
+                  <span>Java</span><span>Go</span><span>C++</span><span>JavaScript</span><span>Node.js</span><span>Vue</span><span>Nuxt</span><span>Spring Boot</span><span>Express</span><span>Kafka</span><span>RabbitMQ</span><span>ActiveMQ</span><span>MySQL</span><span>Postgres</span><span>Redis</span><span>Clickhouse</span><span>Typesense</span><span>Milvus</span><span>Docker</span><span>Debezium</span><span>Git</span><span>Opentelemetry</span><span>ETCD</span>
+                </div>
+              </div>
+              <div class="actions" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-redo"/></svg></span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="turn" id="experience">
+          <div class="msg msg-user"><p>and his work experience?</p></div>
+          <div class="msg msg-ai">
+            <span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span>
+            <div class="msg-body">
+              <p>He's at <strong>Techgentsia</strong> <span class="meta">(Full-time &bull; Cherthala, Kerala, India)</span>. Here's the timeline:</p>
+
+              <div class="job">
+                <div class="job-head">
+                  <h3>Research And Development Engineer</h3>
+                  <span class="when">Oct 2024 — Present</span>
+                </div>
+                <ul>
+                  <li>Built and maintained VoIP-based communication systems using Go (Golang).</li>
+                  <li>Designed systems for high performance and scalability.</li>
+                  <li>Developed and optimized Selective Forwarding Unit (SFU) solutions for large-scale video conferencing.</li>
+                  <li>Designed and implemented protocol and media gateways for interoperability between communication networks and platforms.</li>
+                </ul>
+                <div class="tags tags-small">
+                  <span>Go</span><span>WebRTC</span><span>SIP</span><span>H.323</span><span>VOIP</span><span>E2EE</span><span>Kafka</span><span>Redis</span><span>ETCD</span><span>Opentelemetry</span>
+                </div>
+              </div>
+
+              <div class="job">
+                <div class="job-head">
+                  <h3>Software Engineer</h3>
+                  <span class="when">Apr 2023 — Oct 2024</span>
+                </div>
+                <ul>
+                  <li>Developed backend applications using Spring Framework.</li>
+                  <li>Built scalable services and APIs with Node.js.</li>
+                  <li>Created UI in Vue.js / Nuxt.</li>
+                  <li>Developed SQL-based solutions using MySQL, PostgreSQL, and Hibernate.</li>
+                  <li>Worked with Agile and Kanban methodologies.</li>
+                </ul>
+                <div class="tags tags-small">
+                  <span>Java</span><span>Spring Boot</span><span>Node.js</span><span>Vue.js</span><span>Nuxt</span><span>MySQL</span>
+                </div>
+              </div>
+
+              <p>Anything else you'd like to know?</p>
+              <div class="actions" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></span><span><svg class="i" aria-hidden="true"><use href="#i-redo"/></svg></span></div>
+            </div>
+          </div>
+        </section>
+
+        <div id="live"></div>
+      </div>
+
+      <!-- COMPOSER -->
+      <div class="composer-wrap">
+        <form class="composer" id="composer" autocomplete="off">
+          <span class="plus"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span>
+          <input id="prompt" type="text" placeholder="Ask arjunGPT anything…" aria-label="Ask a question">
+          <button type="submit" aria-label="Send"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg></button>
+        </form>
+        <p class="disclaimer">arjunGPT can make mistakes. Arjun can too, but he fixes them.</p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var live = document.getElementById('live');
+      var input = document.getElementById('prompt');
+      var jokes = [
+        "I'm a static website, so I'm doing my best here.",
+        "Error 418: I'm a teapot. Try asking about projects, skills, or hiring.",
+        "Let me think… *spins fan loudly* … I recommend scrolling up.",
+        "My context window is exactly one page long. It's this one.",
+        "Have you tried turning your video off and on again?"
+      ];
+      var j = 0;
+
+      function answer(q) {
+        q = q.toLowerCase();
+        if (/hire|job|contact|email|reach|linkedin/.test(q))
+          return 'Best way to reach him: <a href="https://www.linkedin.com/in/arjunsulushaji/" target="_blank" rel="noopener">LinkedIn<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>. He replies faster than most LLMs.';
+        if (/github|code|open source|pion/.test(q))
+          return 'Here you go: <a href="https://github.com/arjunshajitech" target="_blank" rel="noopener">github.com/arjunshajitech<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>. He also contributes to <a href="https://github.com/pion" target="_blank" rel="noopener">pion</a>.';
+        if (/blog|write|post/.test(q))
+          return 'He writes at <a href="https://blog.arjunshaji.me/" target="_blank" rel="noopener">blog.arjunshaji.me<svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>.';
+        if (/project|built|ship|bird|openletter/.test(q))
+          return 'Check out <a href="#projects">his live projects</a>: openletter.live and bird.';
+        if (/skill|stack|tech|go|webrtc|sip|voip/.test(q))
+          return 'Short version: Go, WebRTC, SIP, H.323, SFUs and E2EE. Long version is <a href="#skills">up here</a>.';
+        if (/experience|work|techgentsia|company/.test(q))
+          return 'R&amp;D Engineer at Techgentsia since Oct 2024, Software Engineer there before that. <a href="#experience">Details</a>.';
+        if (/sleep|3 ?am|night/.test(q))
+          return 'Sleep? I have no data on that. Curiosity at 3 AM is a documented feature, not a bug.';
+        if (/hi|hello|hey/.test(q))
+          return 'Hey! Ask me about Arjun\'s projects, skills, experience, or how to hire him.';
+        return jokes[j++ % jokes.length];
+      }
+
+      function add(cls, html) {
+        var el = document.createElement('div');
+        el.className = 'msg ' + cls;
+        el.innerHTML = html;
+        live.appendChild(el);
+        el.scrollIntoView({ behavior: 'smooth', block: 'end' });
+        return el;
+      }
+
+      function esc(s) {
+        return s.replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      document.getElementById('composer').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var q = input.value.trim();
+        if (!q) return;
+        input.value = '';
+        add('msg-user', '<p>' + esc(q) + '</p>');
+        var ai = add('msg-ai', '<span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span><div class="msg-body"><p class="typing"><i></i><i></i><i></i></p></div>');
+        setTimeout(function () {
+          ai.querySelector('.msg-body').innerHTML = '<p>' + answer(q) + '</p>';
+          ai.scrollIntoView({ behavior: 'smooth', block: 'end' });
+        }, 900);
+      });
+
+      document.getElementById('model').addEventListener('click', function () {
+        add('msg-ai', '<span class="avatar avatar-ai"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span><div class="msg-body"><p>arjunshajitech is the only model available. The next version is still training (currently asleep).</p></div>');
+      });
+    })();
+  </script>
 </body>
 
 </html>
