@@ -1,4 +1,4 @@
-/* Fonts are shared with blog.arjunshaji.me */
+/* Fonts and colors are shared with blog.arjunshaji.me */
 @font-face { font-family: "Bricolage Grotesque"; src: url(assets/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
 @font-face { font-family: "Maple Mono"; src: url(assets/fonts/maple-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Maple Mono"; src: url(assets/fonts/maple-mono-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
@@ -16,6 +16,7 @@
   --mono: "Maple Mono", ui-monospace, Menlo, Consolas, monospace;
 
   --side: #171717;
+  --top: #0a0a0a;
   --side-edge: #2e2e2e;
   --side-hover: #262626;
   --pattern: url(assets/pattern.svg);
@@ -42,25 +43,26 @@
   --button: #171717;
   --button-text: #fafafa;
   --button-hover: #333333;
-  --name-end: #e0701a;
+  --name-end: #d4600c;
 
-  --side: #fafafa;
-  --side-edge: #e5e5e5;
-  --side-hover: #ededed;
+  --side: #ffe6cc;
+  --top: #ffe6cc;
+  --side-edge: #fbd3ab;
+  --side-hover: #fbd3ab;
   --pattern: url(assets/pattern-light.svg);
 
-  --paper: #ffffff;
+  --paper: #fff4e8;
   --card: #ffffff;
-  --edge: #e5e5e5;
-  --shadow: rgba(0, 0, 0, 0.05);
+  --edge: #f6dcc2;
+  --shadow: rgba(179, 74, 0, 0.1);
   --text: #262626;
   --heading: #0a0a0a;
-  --muted: #666666;
-  --accent: #b34a00;
-  --code: #ededed;
-  --code-block: #f5f5f5;
+  --muted: #5f5a55;
+  --accent: #a84500;
+  --code: #fbd9b8;
+  --code-block: #ffe6cc;
   --code-text: #171717;
-  --code-muted: #666666;
+  --code-muted: #5f5a55;
   color-scheme: light;
 }
 
@@ -211,7 +213,7 @@ a .i { width: 0.85em; height: 0.85em; margin-left: 0.15em; }
   height: 60px;
   padding: 0 1.25rem;
   border-bottom: 1px solid var(--edge);
-  background: var(--paper) url(assets/grain.svg);
+  background: var(--top) url(assets/grain.svg);
 }
 .model {
   display: inline-flex;
