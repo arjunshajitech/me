@@ -45,7 +45,7 @@ h1 { width: min-content; font-size: 3.75rem; line-height: 1.1; letter-spacing: -
 /* About */
 .about { display: flex; flex-wrap: wrap-reverse; align-items: flex-end; gap: 2rem 4rem; margin-top: 9rem; }
 .about-text { display: flex; flex-direction: column; gap: 0.75rem; width: min(30rem, 95%); font-size: 0.9375rem; }
-.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.portrait { width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1); }
 .line-about { margin-top: 2rem; }
 
 /* Experience */
